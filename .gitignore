@@ -1,0 +1,19 @@
+# Obsidian workspace state — личное для каждого устройства, не синхронизируем
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/graph.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Trash
+.trash/
+
+# Editor
+*.swp
+*~
+.vscode/
+.idea/
